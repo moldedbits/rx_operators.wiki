@@ -8,10 +8,10 @@ Its a work in progress, and the current status can be checked in the README or h
 
 To contribute,
 
-* Select an operator from the [TODO](https://github.com/moldedbits/rx_operators/wiki/home#todo) section in this wiki
-* Move it to [In progress](https://github.com/moldedbits/rx_operators/wiki/home#in-progress) and add a link to your github profile
+* Select an operator from the [[TODO|home#todo]] section in this wiki
+* Move it to [[In progress|home#in-progress]] and add a link to your github profile
 * Once finished, create a pr against master
-* Once the pr is merged, update the wiki to move the operator to [Done](https://github.com/moldedbits/rx_operators/wiki/home#done)
+* Once the pr is merged, update the wiki to move the operator to [[Done|home#done]]
 
 ## Operators
 
