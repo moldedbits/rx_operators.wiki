@@ -17,18 +17,16 @@ To contribute,
 
 ### Done
 
-* Observable.create for RxJava 2.x
+* Observable.create for RxJava 2.x and RxKotlin
 
 ### In Progress
 
-*
+* [Defer](http://reactivex.io/documentation/operators/defer.html) - Anuj
 
 ### TODO
 
 #### Creating observables
 
-* Create for RxKotlin
-* Defer — do not create the Observable until the observer subscribes, and create a fresh Observable for each observer
 * Empty/Never/Throw — create Observables that have very precise and limited behavior
 * From — convert some other object or data structure into an Observable
 * Interval — create an Observable that emits a sequence of integers spaced by a particular time interval
