@@ -17,7 +17,7 @@ To contribute,
 
 ### Done
 
-* Observable.create for RxJava 2.x and RxKotlin
+* [Create](http://reactivex.io/documentation/operators/create.html)
 * [Defer](http://reactivex.io/documentation/operators/defer.html)
 
 ### In Progress
