@@ -19,16 +19,16 @@ To contribute,
 
 * [Create](http://reactivex.io/documentation/operators/create.html)
 * [Defer](http://reactivex.io/documentation/operators/defer.html)
+* [Empty/Never/Throw](http://reactivex.io/documentation/operators/empty-never-throw.html)
 
 ### In Progress
 
-* [Empty/Never/Throw](http://reactivex.io/documentation/operators/empty-never-throw.html) - Anuj
+* [From](http://reactivex.io/documentation/operators/from.html) - Anuj
 
 ### TODO
 
 #### Creating observables
 
-* From — convert some other object or data structure into an Observable
 * Interval — create an Observable that emits a sequence of integers spaced by a particular time interval
 * Just — convert an object or a set of objects into an Observable that emits that or those objects
 * Range — create an Observable that emits a range of sequential integers
