@@ -20,7 +20,10 @@ To contribute,
 * [Create](http://reactivex.io/documentation/operators/create.html)
 * [Defer](http://reactivex.io/documentation/operators/defer.html)
 * [Empty/Never/Throw](http://reactivex.io/documentation/operators/empty-never-throw.html)
-* [Timestamp] (http://reactivex.io/documentation/operators/timestamp.html)
+* [Timestamp](http://reactivex.io/documentation/operators/timestamp.html)
+* [Map](http://reactivex.io/documentation/operators/map.html)
+* [SubscribeOn](http://reactivex.io/documentation/operators/subscribeon.html)
+* [ObserveOn](http://reactivex.io/documentation/operators/observeon.html)
 
 ### In Progress
 
