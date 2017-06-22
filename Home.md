@@ -36,7 +36,7 @@ To contribute,
 
 ### In Progress
 
-* Interval — create an Observable that emits a sequence of integers spaced by a particular time interval
+* [Interval](http://reactivex.io/documentation/operators/interval.html) - Anuj
 
 ### TODO
 
