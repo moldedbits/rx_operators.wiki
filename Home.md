@@ -23,6 +23,7 @@ To contribute,
 * [Defer](http://reactivex.io/documentation/operators/defer.html)
 * [Empty/Never/Throw](http://reactivex.io/documentation/operators/empty-never-throw.html)
 * [From](http://reactivex.io/documentation/operators/from.html)
+* [Interval](http://reactivex.io/documentation/operators/interval.html)
 
 #### Transforming observables
 
@@ -36,15 +37,14 @@ To contribute,
 
 ### In Progress
 
-* [Interval](http://reactivex.io/documentation/operators/interval.html) - Anuj
+* [Just](http://reactivex.io/documentation/operators/just.html) - Anuj
+* [Range](http://reactivex.io/documentation/operators/range.html) - Anuj
+* [Repeat](http://reactivex.io/documentation/operators/repeat.html) - Anuj
 
 ### TODO
 
 #### Creating observables
 
-* Just — convert an object or a set of objects into an Observable that emits that or those objects
-* Range — create an Observable that emits a range of sequential integers
-* Repeat — create an Observable that emits a particular item or sequence of items repeatedly
 * Start — create an Observable that emits the return value of a function
 * Timer — create an Observable that emits a single item after a given delay
 
