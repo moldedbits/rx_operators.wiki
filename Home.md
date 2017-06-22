@@ -24,6 +24,9 @@ To contribute,
 * [Empty/Never/Throw](http://reactivex.io/documentation/operators/empty-never-throw.html)
 * [From](http://reactivex.io/documentation/operators/from.html)
 * [Interval](http://reactivex.io/documentation/operators/interval.html)
+* [Just](http://reactivex.io/documentation/operators/just.html)
+* [Range](http://reactivex.io/documentation/operators/range.html)
+* [Repeat](http://reactivex.io/documentation/operators/repeat.html)
 
 #### Transforming observables
 
@@ -37,16 +40,10 @@ To contribute,
 
 ### In Progress
 
-* [Just](http://reactivex.io/documentation/operators/just.html) - Anuj
-* [Range](http://reactivex.io/documentation/operators/range.html) - Anuj
-* [Repeat](http://reactivex.io/documentation/operators/repeat.html) - Anuj
+* [Start](http://reactivex.io/documentation/operators/start.html)
+* [Timer](http://reactivex.io/documentation/operators/timer.html)
 
 ### TODO
-
-#### Creating observables
-
-* Start — create an Observable that emits the return value of a function
-* Timer — create an Observable that emits a single item after a given delay
 
 #### Transforming observables
 
