@@ -27,6 +27,8 @@ To contribute,
 * [Just](http://reactivex.io/documentation/operators/just.html)
 * [Range](http://reactivex.io/documentation/operators/range.html)
 * [Repeat](http://reactivex.io/documentation/operators/repeat.html)
+* [Start](http://reactivex.io/documentation/operators/start.html)
+* [Timer](http://reactivex.io/documentation/operators/timer.html)
 
 #### Transforming observables
 
@@ -40,14 +42,14 @@ To contribute,
 
 ### In Progress
 
-* [Start](http://reactivex.io/documentation/operators/start.html)
-* [Timer](http://reactivex.io/documentation/operators/timer.html)
+#### Transforming observables
+
+* [Buffer](http://reactivex.io/documentation/operators/buffer.html)
 
 ### TODO
 
 #### Transforming observables
 
-* Buffer — periodically gather items from an Observable into bundles and emit these bundles rather than emitting the items one at a time
 * FlatMap — transform the items emitted by an Observable into Observables, then flatten the emissions from those into a single Observable
 * GroupBy — divide an Observable into a set of Observables that each emit a different group of items from the original Observable, organized by key
 * Map — transform the items emitted by an Observable by applying a function to each item
