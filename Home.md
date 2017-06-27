@@ -44,7 +44,7 @@ To contribute,
 
 #### Transforming observables
 
-* [Buffer](http://reactivex.io/documentation/operators/buffer.html)
+* [Buffer](http://reactivex.io/documentation/operators/buffer.html) - anuj
 
 ### TODO
 
