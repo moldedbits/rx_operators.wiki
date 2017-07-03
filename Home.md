@@ -34,6 +34,7 @@ To contribute,
 
 * [Buffer](http://reactivex.io/documentation/operators/buffer.html)
 * [Map](http://reactivex.io/documentation/operators/map.html)
+* [FlatMap](http://reactivex.io/documentation/operators/flatmap.html)
 
 #### Observable utility operators
 
@@ -45,13 +46,12 @@ To contribute,
 
 #### Transforming observables
 
-* [FlatMap](http://reactivex.io/documentation/operators/flatmap.html) - anuj
+* [GroupBy](http://reactivex.io/documentation/operators/groupby.html) - anuj
 
 ### TODO
 
 #### Transforming observables
 
-* GroupBy — divide an Observable into a set of Observables that each emit a different group of items from the original Observable, organized by key
 * Map — transform the items emitted by an Observable by applying a function to each item
 * Scan — apply a function to each item emitted by an Observable, sequentially, and emit each successive value
 * Window — periodically subdivide items from an Observable into Observable windows and emit these windows rather than emitting the items one at a time
